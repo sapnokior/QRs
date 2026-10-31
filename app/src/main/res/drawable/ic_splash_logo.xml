@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- QR Code Graphic Group (Centered & Scaled down) -->
+    <group
+        android:translateX="116"
+        android:translateY="116"
+        android:pivotX="140"
+        android:pivotY="140"
+        android:scaleX="0.70"
+        android:scaleY="0.70">
+        <path
+            android:fillType="evenOdd"
+            android:pathData="M0,0 L112,0 L112,112 L0,112 Z M24,24 L24,88 L88,88 L88,24 Z M48,44 L64,44 A4,4 0 0,1 68,48 L68,64 A4,4 0 0,1 64,68 L48,68 A4,4 0 0,1 44,64 L44,48 A4,4 0 0,1 48,44 Z M168,0 L280,0 L280,112 L168,112 Z M192,24 L192,88 L256,88 L256,24 Z M216,44 L232,44 A4,4 0 0,1 236,48 L236,64 A4,4 0 0,1 232,68 L216,68 A4,4 0 0,1 212,64 L212,48 A4,4 0 0,1 216,44 Z M0,168 L112,168 L112,280 L0,280 Z M24,192 L24,256 L88,256 L88,192 Z M48,212 L64,212 A4,4 0 0,1 68,216 L68,232 A4,4 0 0,1 64,236 L48,236 A4,4 0 0,1 44,232 L44,216 A4,4 0 0,1 48,212 Z M152,144 L172,144 A8,8 0 0,1 180,152 L180,172 A8,8 0 0,1 172,180 L152,180 A8,8 0 0,1 144,172 L144,152 A8,8 0 0,1 152,144 Z M206,144 L218,144 A6,6 0 0,1 224,150 L224,162 A6,6 0 0,1 218,168 L206,168 A6,6 0 0,1 200,162 L200,150 A6,6 0 0,1 206,144 Z M150,200 L162,200 A6,6 0 0,1 168,206 L168,218 A6,6 0 0,1 162,224 L150,224 A6,6 0 0,1 144,218 L144,206 A6,6 0 0,1 150,200 Z M186,200 L222,200 A6,6 0 0,1 228,206 L228,218 A6,6 0 0,1 222,224 L186,224 A6,6 0 0,1 180,218 L180,206 A6,6 0 0,1 186,200 Z M252,144 L272,144 A8,8 0 0,1 280,152 L280,216 A8,8 0 0,1 272,224 L252,224 A8,8 0 0,1 244,216 L244,152 A8,8 0 0,1 252,144 Z M252,244 L272,244 A8,8 0 0,1 280,252 L280,272 A8,8 0 0,1 272,280 L252,280 A8,8 0 0,1 244,272 L244,252 A8,8 0 0,1 252,244 Z M200,244 L220,244 A8,8 0 0,1 228,252 L228,272 A8,8 0 0,1 220,280 L200,280 A8,8 0 0,1 192,272 L192,252 A8,8 0 0,1 200,244 Z M150,244 L162,244 A6,6 0 0,1 168,250 L168,274 A6,6 0 0,1 162,280 L150,280 A6,6 0 0,1 144,274 L144,250 A6,6 0 0,1 150,244 Z M150,92 L162,92 A6,6 0 0,1 168,98 L168,110 A6,6 0 0,1 162,116 L150,116 A6,6 0 0,1 144,110 L144,98 A6,6 0 0,1 150,92 Z M184,112 L200,112 A4,4 0 0,1 204,116 L204,128 A4,4 0 0,1 200,132 L184,132 A4,4 0 0,1 180,128 L180,116 A4,4 0 0,1 184,112 Z M96,144 L108,144 A4,4 0 0,1 112,148 L112,164 A4,4 0 0,1 108,168 L96,168 A4,4 0 0,1 92,164 L92,148 A4,4 0 0,1 96,144 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="0"
+                    android:startY="0"
+                    android:endX="280"
+                    android:endY="280"
+                    android:type="linear">
+                    <item android:color="#FF38BDF8" android:offset="0.0" />
+                    <item android:color="#FF0284C7" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
