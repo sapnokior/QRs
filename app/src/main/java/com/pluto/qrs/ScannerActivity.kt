@@ -4,6 +4,8 @@ import android.Manifest
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.media.AudioManager
+import android.media.ToneGenerator
 import android.os.Build
 import android.os.Bundle
 import android.os.VibrationEffect
@@ -162,6 +164,28 @@ fun ScannerScreen(
     var cameraControl by remember { mutableStateOf<androidx.camera.core.CameraControl?>(null) }
     var lastScannedAwb by remember { mutableStateOf<String?>(null) }
 
+    val toneGenerator = remember {
+        try {
+            ToneGenerator(AudioManager.STREAM_MUSIC, 100)
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    DisposableEffect(Unit) {
+        onDispose {
+            try {
+                toneGenerator?.release()
+            } catch (_: Exception) {}
+        }
+    }
+
+    fun triggerBeep() {
+        try {
+            toneGenerator?.startTone(ToneGenerator.TONE_PROP_BEEP, 150)
+        } catch (_: Exception) {}
+    }
+
     fun triggerVibration() {
         try {
             val vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
@@ -192,6 +216,7 @@ fun ScannerScreen(
         }
         if (addedNew) {
             triggerVibration()
+            triggerBeep()
             manualText = AwbUtils.formatAwbsForSharing(scannedList)
         }
     }
